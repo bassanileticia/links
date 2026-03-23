@@ -3,9 +3,6 @@
     padding: 0;
 }
 body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
     height: 100vh;
     background-color: #c0c4dd;
 }
@@ -15,6 +12,8 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    max-width: 50em;
+    margin: 0 auto;
     justify-content: center;
     gap: 1em;
     padding: 5em;
@@ -25,4 +24,12 @@ body {
 .container > img {
     max-width: 50em;
     border-radius: 50em;
+}
+
+footer {
+    background-color: antiquewhite;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
 }
